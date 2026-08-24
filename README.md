@@ -1,0 +1,2 @@
+# Free-claude-MAX
+go to that link :https://claude.com/contact-sales/claude-for-oss?mcp_token=eyJwaWQiOjUwMDIwNjYsInNpZCI6OTUzNTU5ODI4LCJheCI6IjU5Y2E1OWIxYWMwMmI3OTE1ODFlYjkwMmM3MGM4YzRiIiwidHMiOjE3ODc1NzA5NTgsImV4cCI6MTc4OTk5MDE1OH0.-jsky6Lz8k_641P3UuXZlrjhYJR2jItPWY3DvxxaB4U
